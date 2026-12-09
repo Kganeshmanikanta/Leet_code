@@ -26,6 +26,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0387-first-unique-character-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Kganeshmanikanta/Leet_code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## String Matching
 |  |
@@ -57,8 +58,17 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0242-valid-anagram) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
