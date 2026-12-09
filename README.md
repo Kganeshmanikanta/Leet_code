@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0242-valid-anagram](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0242-valid-anagram) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Kganeshmanikanta/Leet_code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## String Matching
 |  |
@@ -52,4 +53,12 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Kganeshmanikanta/Leet_code/tree/master/1004-max-consecutive-ones-iii) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Kganeshmanikanta/Leet_code/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
